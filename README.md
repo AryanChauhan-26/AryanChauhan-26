@@ -6,8 +6,9 @@
 
 
 # <h2>💫 About Me:</h2>
-<div align="center">
 
+
+<div align="center">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1800&color=22D3EE&center=true&vCenter=true&width=700&lines=Computer+Science+%28AI%29+Student;Frontend+Developer;Java+%7C+JavaScript+%7C+Web+Development;Exploring+Artificial+Intelligence;Building+Ideas+Into+Reality" alt="Typing animation"/>
 </div>
 
