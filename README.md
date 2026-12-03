@@ -4,7 +4,6 @@
   <img src="https://raw.githubusercontent.com/DhruvGorasiya/DhruvGorasiya/main/header.gif" alt="Pixel Art Developer Setup" width="100%"/>
 </div>
 
-
 # <h2>💫 About Me:</h2>
 
 
