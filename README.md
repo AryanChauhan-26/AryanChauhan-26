@@ -1,5 +1,4 @@
 <h1 align="center">Hi 👋, I'm Aryan Chauhan</h1>
-
 <div align="center">
   <img src="https://raw.githubusercontent.com/DhruvGorasiya/DhruvGorasiya/main/header.gif" alt="Pixel Art Developer Setup" width="100%"/>
 </div>
