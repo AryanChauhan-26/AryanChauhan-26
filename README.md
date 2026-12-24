@@ -3,6 +3,13 @@
   <img src="https://raw.githubusercontent.com/DhruvGorasiya/DhruvGorasiya/main/header.gif" alt="Pixel Art Developer Setup" width="100%"/>
 </div>
 
+<p align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:7B2FF7,30:24106B,65:075BCE,100:020617&height=230&section=header&text=ARYAN%20CHAUHAN&fontSize=48&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Frontend%20Developer%20%7C%20Open%20Source%20Contributor&descAlignY=60&descSize=17"
+    width="100%"
+  />
+</p>
+
 # <h2>💫 About Me:</h2>
 
 <div align="center">
