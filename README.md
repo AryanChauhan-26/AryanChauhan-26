@@ -12,15 +12,6 @@
 I'm a first-year Computer Science (AI) student at Vedam School of Technology, passionate about building things for the web and exploring how AI can make software smarter.<br>🎓 Currently studying B.Tech in Computer Science (AI)<br>💻 Learning and building with HTML, CSS, and Java Script<br>🎨 Enjoy creating clean, functional frontend designs<br>🚀 Always exploring new projects to sharpen my skills<br>🌱 Actively growing my knowledge in web development and AI
 
 
-<h2>Proof at a glance</h2>
-
-<p align="center">
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=AryanChauhan-26"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=AryanChauhan-26&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F297678614%3Fu%3Da02a82ec5b56c9b25a0b2916ee4116b80925eceb%26v%3D4&v=recruiter-stats-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stats?username=AryanChauhan-26&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F297678614%3Fu%3Da02a82ec5b56c9b25a0b2916ee4116b80925eceb%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Arya Chauhan GitHub proof metrics" />
-</picture></a>
-</p>
-
 <h2>Technical toolkit</h2>
 
 <p align="center">
