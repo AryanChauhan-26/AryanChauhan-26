@@ -24,7 +24,6 @@ I'm a first-year Computer Science (AI) student at Vedam School of Technology, pa
 
 ![Contribution graph](https://raw.githubusercontent.com/AryanChauhan-26/AryanChauhan-26/output/snake-dark.svg)
 
-<hr />
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aryanchauhan7)[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:aryan.chauhanarch7@gmail.com) 
