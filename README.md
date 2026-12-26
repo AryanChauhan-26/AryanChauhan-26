@@ -22,14 +22,7 @@ I'm a first-year Computer Science (AI) student at Vedam School of Technology, pa
 </p>
 
 
-<h2>Consistency signal</h2>
-
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=AryanChauhan-26&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F297678614%3Fu%3Da02a82ec5b56c9b25a0b2916ee4116b80925eceb%26v%3D4&v=recruiter-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=AryanChauhan-26&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F297678614%3Fu%3Da02a82ec5b56c9b25a0b2916ee4116b80925eceb%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Aryan Chauhan contribution activity" />
-</picture>
-</p>
+![Contribution graph](https://raw.githubusercontent.com/AryanChauhan-26/AryanChauhan-26/output/snake-dark.svg)
 
 <hr />
 
